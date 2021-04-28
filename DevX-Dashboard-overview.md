@@ -1,4 +1,4 @@
-# DevX Dashboard overview
+<!-- markdownlint-disable MD041 -->
 
 The [DevX Dashboard](https://devxdashboard.azurewebsites.net/) collects information about GitHub repositories in the microsoftgraph organization and reports on the health of repositories containing code for customer-facing samples, SDKs, and other Graph tools such as Graph Explorer.
 
